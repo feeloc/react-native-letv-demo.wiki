@@ -1,3 +1,3 @@
 # Welcome to the react-native-letv-demo wiki!
 
-<iframe src="//www.slideshare.net/slideshow/embed_code/key/KoOlrPNM4WCDY" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/feeloc/react-native-by-letv" title="react native by letv" target="_blank">react native by letv</a> </strong> from <strong><a href="//www.slideshare.net/feeloc" target="_blank">feeloc</a></strong> </div>
+[share ppt](http://www.slideshare.net/feeloc/react-native-by-letv)
